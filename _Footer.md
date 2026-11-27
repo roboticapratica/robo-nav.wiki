@@ -1,5 +1,5 @@
-<div align="center">
-<br>
+<div align="center"><br>
+
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 ![GitHub License](https://img.shields.io/github/license/roboticapratica/robo-nav)
 
