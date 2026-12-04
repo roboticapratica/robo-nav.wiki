@@ -1,4 +1,4 @@
-# 🦇 Robô NAV — Instalação e Teste do Sensor HC-SR04
+# 🦇 Robô NAV - Instalação e Teste do Sensor HC-SR04
 
 Nesta etapa, vamos dar "visão" ao robô. Antes de ligar os motores, faremos a conexão apenas do sensor ultrassônico **HC-SR04**, prepararemos a distribuição de energia de **5V** na mini protoboard e validaremos as leituras com um código de teste.
 
@@ -7,9 +7,9 @@ Nesta etapa, vamos dar "visão" ao robô. Antes de ligar os motores, faremos a c
 ## 🧠 Como o sensor HC-SR04 funciona?
 
 O HC-SR04 funciona como o sonar de um morcego (ecolocalização):
-1. **Emissão (`TRIG`):** Um dos "olhos" (transdutor *T*) dispara um pulso sonoro de alta frequência, inaudível para humanos.
+1. **Emissão (`TRIG`):** Um dos "olhos" (transdutor *T* ) dispara um pulso sonoro de alta frequência, inaudível para humanos.
 2. **Reflexão:** Se houver um obstáculo à frente, essa onda sonora bate no objeto e volta em forma de eco.
-3. **Recepção (`ECHO`):** O segundo "olho" (transdutor *R*) capta o retorno do som.
+3. **Recepção (`ECHO`):** O segundo "olho" (transdutor *R* ) capta o retorno do som.
 
 O Arduino mede o tempo exato entre o envio e o retorno do sinal e, usando a velocidade do som, calcula a distância até o obstáculo em centímetros.
 
