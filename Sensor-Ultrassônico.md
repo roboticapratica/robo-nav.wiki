@@ -13,13 +13,15 @@ O HC-SR04 funciona como o sonar de um morcego (ecolocalização):
 
 O Arduino mede o tempo exato entre o envio e o retorno do sinal e, usando a velocidade do som, calcula a distância até o obstáculo em centímetros.
 
+![hc-sr04](https://github.com/roboticapratica/robo-nav/blob/main/img/hc-sr04.png)
+
 ---
 
 ## 🔌 Esquema de Ligação
 
 Observe que o pino **5V** do Arduino vai primeiro para a mini protoboard. Fazemos isso para criar um pequeno barramento de distribuição, já que na próxima etapa precisaremos alimentar também a ponte H **L293D** com 5V.
 
-`[INSIRA AQUI A IMAGEM DO ESQUEMA NO TINKERCAD]`
+![hc-sr04](https://github.com/roboticapratica/robo-nav/blob/main/img/sensor.png)
 
 ### Tabela de conexões
 
@@ -38,7 +40,7 @@ Observe que o pino **5V** do Arduino vai primeiro para a mini protoboard. Fazemo
 
 Com os componentes já fixados no chassi, faça a passagem dos cabos com atenção:
 
-`[INSIRA AQUI A FOTO REAL DO SENSOR MONTADO NO CHASSI]`
+![hc-sr04](https://github.com/roboticapratica/robo-nav/blob/main/img/sonarchassi.jpg)
 
 ### 💡 Dicas de montagem e prevenção de erros:
 * **Use jumpers Macho-Fêmea:** Como o sensor HC-SR04 possui pinos machos expostos, utilize cabos com ponta fêmea para encaixar diretamente neles sem precisar soldar.
